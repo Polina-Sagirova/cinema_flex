@@ -1,0 +1,334 @@
+@font-face {
+  font-family: 'Merriweather', 'Inter';
+  src: url('Merriweather-VariableFont_opsz,wdth,wght.ttf') format('ttf'),
+  url('Inter-VariableFont_opsz,wght.ttf') format('ttf');
+}
+
+body {
+    background-color: #050508;
+    margin: 0px;
+}
+.background-full {
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    background-color: #111924;
+    opacity: 77%;
+    margin-top: 0px;
+    position: fixed;
+}
+* {
+  box-sizing: border-box;
+}
+
+.payment-card {
+  width: 100%;
+  position: fixed;
+  z-index: 4;
+    height: 94%;
+    background-color: #050508;
+    margin: 2% 21%;
+    border-radius: 51px;
+     max-width: 900px;
+  color: #fff;
+  padding: 20px 40px;
+  background-color: #0a0a0a;
+  border-radius: 16px;
+}
+/* --- Стилизация строк с информацией --- */
+.info-row {
+  display: flex;
+  gap: 20px; /* Расстояние между блоками */
+  margin-top: 12px;
+}
+
+.info-item {
+  flex: 1; /* Занимает равную долю ширины */
+  background-color: #0d1b2a;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.info-item .label {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-item .value {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Чтобы цена не растягивалась на всю ширину при адаптиве */
+.total-price {
+  font-weight: bold;
+  color: #00bfff;
+  margin-top: 16px;
+  text-align: right;
+}
+/* --- Информационные блоки --- */
+.order-info,
+.seats-info {
+  margin-bottom: 8px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.order-info h3,
+.seats-info h3 {
+  font-size: 18px;
+  margin: 0 0 12px 0;
+  color: #cfcfcf;
+}
+
+.order-info p,
+.seats-info p {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: #e0e0e0;
+}
+
+.total-price {
+  font-weight: bold;
+  color: #00bfff;
+  margin-top: 12px;
+}
+
+/* --- Форма оплаты --- */
+.payment-form .form-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #bfbfbf;
+}
+
+.form-input {
+  width: 100%;
+  height: 50px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 0 16px;
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+/* --- Выбор способа оплаты (три маленьких блока) --- */
+.payment-methods {
+  border: none;
+  padding: 0;
+  margin-bottom: 28px;
+  display: flex;
+  gap: 12px;
+}
+
+.method-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 10px 14px;
+  background-color: #0d1b2a;
+  border-radius: 8px;
+  flex-grow: 1;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.method-option input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #00bfff;
+}
+
+.method-option:hover {
+  transform: translateY(-2px);
+}
+
+/* --- Кнопка Оплатить --- */
+.btn-pay {
+  width: 50%;
+  margin: 0px 25%;
+  height: 52px;
+  background-color: #002b5c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-pay:hover {
+  background-color: #003d7a;
+}
+
+h1, h2, h3 {
+    font-family: 'Merriweather';
+    color: #E2E8F0;
+}
+
+.nav-around {
+    padding: 0px;
+    z-index: 2;
+    margin-top: 0px;
+}
+.navigation {
+    background-color: #000043;
+}
+.logo {
+    margin: 3px 2px 1px 38px;
+    border-radius: 16px;
+}
+.labels-main {
+    font-family: 'Merriweather';
+    color: #E2E8F0;
+    font-size: 28px;
+    margin-right: 358px;
+}
+.labels {
+    color: #E2E8F0;
+    font-family: 'Merriweather';
+    font-size: 24px;
+    margin-right: 41px;
+}
+.main-namee {
+    color: #E2E8F0;
+    font-family: 'Merriweather';
+    font-size: 66px;
+    margin-top: 120px;
+}
+.description-text {
+    font-family: 'Arial';
+    color: #F8FAFC;
+    font-size: 23px;
+}
+.main-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 0px;
+}
+.container-calendar-full {
+    width: 45%;
+    background-color: #000043;
+    border-radius: 41px;
+    margin-top: 100px;
+    margin-left: 170px;
+    margin-right: 170px;
+    margin-bottom: 30px;
+}
+.container-calendar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.container-description {
+    padding-left: 70px;
+    width: 55%;
+}
+.calendar-name {
+    color: #E2E8F0;
+    font-family: 'Merriweather';
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+.date-label {
+    padding: 10px 20px;
+    font-family: 'Merriweather';
+    font-size: 22px;
+    margin-left: 40px;
+}
+.date-label-month {
+    padding: 10px 20px;
+    font-family: 'Merriweather';
+    font-size: 22px;
+    margin: 0px 60px;
+}
+.date-label-day {
+    padding: 10px 20px;
+    font-family: 'Merriweather';
+    font-size: 22px;
+    margin-right: 40px;
+}
+.tickets-container-pair {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.image-film {
+    width: 300px;
+    border-radius: 19px;
+    margin: 30px;
+}
+.time-container {
+    display: flex;
+    flex-direction: row;
+}
+.ticket-container {
+    display: flex;
+    background-color: #1E293B;
+    border-radius: 33px;
+    margin: 0px 10px;
+}
+.time {
+    background-color: #000043;
+    border: 1px solid #E2E8F0;
+    margin: 10px;
+    padding: 8px;
+}
+.time-label {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: 'Arial';
+    margin: 0px;
+}
+.time-price {
+    color: #FFFFFF;
+    font-size: 12px;
+    font-family: 'Arial';
+    margin: 0px;
+}
+.film-header {
+    color: #E2E8F0;
+    font-family: 'Merriweather';
+    font-size: 55px;
+    margin-left: 20px;
+    margin-bottom: 0px;
+}
+.film-country {
+    color: #F8FAFC;
+    font-family: 'Arial';
+    font-size: 30px;
+    margin-left: 22px;
+    margin-bottom: 10px;
+}
+.ticket-container-content {
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.background {
+    margin-top: 50px;
+    background-color: #000043;
+}
+.footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #000043;
+    width: 100%;
+}
+.footer-text {
+    color: #E2E8F0;
+}
